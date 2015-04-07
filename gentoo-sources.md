@@ -3,5 +3,5 @@
 ### Flags
 ```
 flaggie dracut +kw::~amd64
-flaggie gentoo-sources::steveeJ +use::build +use::dracut +use::experimental +use::make +use::savedconfig +use::symlink
+flaggie gentoo-sources::steveeJ +use::dracut +use::experimental +use::make +use::savedconfig +use::symlink
 ```
