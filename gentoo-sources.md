@@ -2,5 +2,6 @@
 
 ### USE-flags
 ```
-flaggie sys-kernel/gentoo-sources::steveeJ +use::savedconfig +use::dracut +use::experimental +use::make
+flaggie dracut +kw::~amd64
+flaggie gentoo-sources::steveeJ +use::build +use::dracut +use::experimental +use::make +use::savedconfig +use::symlink
 ```
